@@ -32,7 +32,7 @@
       <action name="Execute" command="firefox-bin"/>
     </keybind>
     <keybind key="W-f">
-      <action name="Execute" command="thunar"/>
+      <action name="Execute" command="luciole"/>
     </keybind>
     <keybind key="W-q">
       <action name="Close"/>
